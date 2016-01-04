@@ -16,4 +16,4 @@ Credit: The initial pass at this is highly based upon the work of [Peter Michaux
   * **replread** - provides a basic hand-coded recursive descent parser and helper functions. Grown organically, I'm sure it can be optimized
   * **repleval** - implements the native C-based eval engine pattered after the meta-evaluator in [SICP](https://mitpress.mit.edu/sicp/). Tons of credit goes to [Peter Michaux](http://peter.michaux.ca/) for his work in pulling this together.
   * **replprint** - a basic recursive print capability used to complete the REPL loop
-* **ptscheme** - the _main()) which sets up the initial environment and implements the REPL itself.  Also, ptscheme.h provides the definition for the object structure used through the implementation
+* **ptscheme** - the _main()_ which sets up the initial environment and implements the REPL itself.  Also, ptscheme.h provides the definition for the object structure used through the implementation
