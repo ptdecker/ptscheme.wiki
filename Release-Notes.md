@@ -9,8 +9,8 @@ A first cut at basic REPL functionality is complete.  Provided functionality inc
 * Primitive types supported include:
   * boolean (examples: #t, #f)
   * character (examples: #'x', #'\n')
-  * integer
-  * string
+  * integer (examples: 1, 004, 78, -4)
+  * string (examples: "hello world")
 * All embedded [C-style escape characters](https://en.wikipedia.org/wiki/Escape_sequences_in_C) are supported (examples: \a, \n, \t)
 * Primitive symbols currently supported include: 'quote', 'define', 'set', 'if', 'lambda', 'begin', 'cond', 'else', 'let', 'and', and 'or'.
 * Primitive functions currently supported include: 'null?', 'boolean?', 'symbol?', 'integer?', 'char?', 'string?', 'pair?', 'procedure?', 'char->integer', 'integer->char', 'number->string', 'string->number', 'symbol->string', 'string->symbol', '+', '-', '*', 'quotient', 'remainder', '=', '<', '>', 'cons', 'car', 'cdr', 'set-car!', 'set-cdr!', 'list', 'eq?', 'apply', 'interaction-environment', 'null-environment', 'environment', 'eval', and 'exit'.
