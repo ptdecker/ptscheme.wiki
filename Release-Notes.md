@@ -1,16 +1,16 @@
 ### Version 0.1
 
 A first cut at basic REPL functionality is complete.  Provided functionality includes:
-    * Primitive types supported include:
-        * boolean (examples: #t, #f)
-        * character (examples: #'x', #'\n')
-        * integer
-        * string
-    * All embedded [C-style escape characters](https://en.wikipedia.org/wiki/Escape_sequences_in_C) are supported (examples: \a, \n, \t)
-    * Primitive symbols currently supported include: 'quote', 'define', 'set', 'if', 'lambda', 'begin', 'cond', 'else', 'let', 'and', and 'or'.
-    * Primitive functions currently supported include: 'null?', 'boolean?', 'symbol?', 'integer?', 'char?', 'string?', 'pair?', 'procedure?', 'char->integer', 'integer->char', 'number->string', 'string->number', 'symbol->string', 'string->symbol', '+', '-', '*', 'quotient', 'remainder', '=', '<', '>', 'cons', 'car', 'cdr', 'set-car!', 'set-cdr!', 'list', 'eq?', 'apply', 'interaction-environment', 'null-environment', 'environment', 'eval', and 'exit'.
-    * No garbage collection -- you will eventually run the heap dry
-    * No file system -- you cannot yet save your work or load Scheme files
-    * Poor error handling -- sometimes the REPL knows how to recover, sometimes it doesn't
-    * Since no file system, no standard library -- what is above is what you've got to work with
 
+* No garbage collection -- you will eventually run the heap dry
+* No file system -- you cannot yet save your work or load Scheme files
+* Poor error handling -- sometimes the REPL knows how to recover, sometimes it doesn't
+* Since no file system, no standard library -- what follows is what you've got to work with
+* Primitive types supported include:
+  * boolean (examples: #t, #f)
+  * character (examples: #'x', #'\n')
+  * integer
+  * string
+* All embedded [C-style escape characters](https://en.wikipedia.org/wiki/Escape_sequences_in_C) are supported (examples: \a, \n, \t)
+* Primitive symbols currently supported include: 'quote', 'define', 'set', 'if', 'lambda', 'begin', 'cond', 'else', 'let', 'and', and 'or'.
+* Primitive functions currently supported include: 'null?', 'boolean?', 'symbol?', 'integer?', 'char?', 'string?', 'pair?', 'procedure?', 'char->integer', 'integer->char', 'number->string', 'string->number', 'symbol->string', 'string->symbol', '+', '-', '*', 'quotient', 'remainder', '=', '<', '>', 'cons', 'car', 'cdr', 'set-car!', 'set-cdr!', 'list', 'eq?', 'apply', 'interaction-environment', 'null-environment', 'environment', 'eval', and 'exit'.
