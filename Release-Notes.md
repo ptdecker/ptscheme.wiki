@@ -1,3 +1,9 @@
+### Version 0.2
+
+Added basic file I/O support:
+
+* Additional primitive functions added include: 'load', 'open-input-port', 'close-input-port', 'eof-object?', 'open-output-port', 'close-output-port', 'input-port?', 'close-port?', 'peek-char', 'read-char', 'write-char', 'read', 'write', and 'error'.
+
 ### Version 0.1
 
 A first cut at basic REPL functionality is complete.  Provided functionality includes:
