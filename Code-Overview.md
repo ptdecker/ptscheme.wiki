@@ -6,7 +6,7 @@ Credit: The initial pass at this is highly based upon the work of [Peter Michaux
 
 * **environments** - Provides functions supporting the list s-expression environments and variable storage. '_init_environment()_' gets everything going by creating an empty environment and global environment singletons. '_setup_enviornment()_' populates a new environment with the primitive procedures. '_define_variable()_', '_set_variable_value()_', and '_lookup_variable_value()_' provide neutered CRUD (no delete) operations on environment variables.  The remaining functions are helpers.
 * **hashtable** - Provides functions to add symbols to, and retrieve them from, a hash table.
-* **lispbool**, **lispchar**, **lispint**, and **lispstr** - Provide a factory function and testors for the booleans, characters, integers, and strings respectively.
+* **lispbool**, **lispchar**, **lispint**, **lispfloat**, and **lispstr** - Provide a factory function and testors for the booleans, characters, integers, real numbers, and strings respectively.
 * **lisperr** - Provides an error object type used by the basic error control approach currently implemented.
 * **lisppair** - Provides functions to build list pairs and return their parts.
 * **memmanager** - Provides memory management functions which, at the current time, are none other than grabbing more space. Also, allocating space for strings is spread through the code and needs to be consolidated into this module too.  Eventually, functions will be expanded out to provide garbage collection.
