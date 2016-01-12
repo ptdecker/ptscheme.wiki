@@ -1,3 +1,13 @@
+### Version 0.3
+
+Extended numbers to also handle reals (floating point):
+
+* Additional primitive functions added include: 'real?'
+* Extended basic math functions primitives ('+', '-', '*', 'quotient', and 'remainder') to support real numbers in addition to integers.
+* IEEE 755 double precision floating point was implemented.
+* Floating point numbers will automatically be converted back to integers if the floating point remainder is exactly zero.
+* Math functions shift to floating point if any floating point number is present in the string of multiple arguments.
+
 ### Version 0.2
 
 Added basic file I/O support:
